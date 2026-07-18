@@ -30,9 +30,5 @@ jobs:
           script: |
             cd ${{ secrets.SERVER_PATH }}
             git pull -X theirs origin main
-
-      - name: Install dependencies
-        run: npm install
-
-      - name: Build project
-        run: npm run build
+            npm install
+            npm run build

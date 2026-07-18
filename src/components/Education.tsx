@@ -31,7 +31,7 @@ export function Education() {
       period: '2022 - 2025',
       location: 'Évry-Courcouronnes, France',
       logo: '/logo/logo_ensiie.png',
-      description: 'Diplôme d\'ingénieur en informatique avec spécialisation en développement logiciel et applications web.',
+      description: 'Ingénieur en informatique spécialisé en développement logiciel et architectures cloud. Formation complète allant de la conception système à la mise en production, avec maîtrise des méthodologies agiles, du CI/CD et des technologies modernes. Alternance permettant une expérience terrain directe en entreprise.',
     },
     {
       school: 'IUT Paris-Saclay',
@@ -40,7 +40,7 @@ export function Education() {
       period: '2020 - 2022',
       location: 'Paris, France',
       logo: '/logo/logo_orsay.png',
-      description: 'Diplôme universitaire de technologie en informatique avec focus sur le développement et les bases de données.',
+      description: 'Fondamentaux solides en développement avec maîtrise des langages clés (Java, SQL, Python) et des concepts fondamentaux (algorithmes, structures de données, bases de données relationnelles). Projets pratiques couvrant la conception, la programmation orientée objet et les systèmes informatiques.',
     },
   ]
 
