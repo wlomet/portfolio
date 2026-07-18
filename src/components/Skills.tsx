@@ -28,22 +28,22 @@ export function Skills() {
     {
       icon: Code,
       title: 'Front-end',
-      skills: ['HTML5', 'CSS3', 'JavaScript', 'React', 'Bootstrap', 'Responsive Design'],
+      skills: ['HTML5', 'CSS3', 'JavaScript', 'TypeScript', 'React', 'Bootstrap', 'Responsive Design', 'Flutter'],
     },
     {
       icon: Cpu,
       title: 'Back-end',
-      skills: ['PHP', 'Laravel', 'Python', 'Django', 'Flask', 'API REST'],
+      skills: ['PHP', 'Laravel', 'Python', 'Django', 'Flask', 'Node.js', 'API REST', 'Java'],
     },
     {
       icon: Database,
       title: 'Bases de données',
-      skills: ['MySQL', 'PostgreSQL', 'MongoDB'],
+      skills: ['MySQL', 'PostgreSQL', 'MongoDB', 'SQL'],
     },
     {
       icon: Globe,
-      title: 'Déploiement',
-      skills: ['Mise en production', 'Maintenance applicative', 'Gestion serveur', 'Déploiement applications web'],
+      title: 'Déploiement & Outils',
+      skills: ['Mise en production', 'Maintenance applicative', 'Gestion serveur', 'Déploiement applications web', 'C++', 'Automatisation'],
     },
   ]
 
