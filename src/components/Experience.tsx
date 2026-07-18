@@ -30,6 +30,7 @@ export function Experience() {
       type: 'CDI',
       period: 'Septembre 2025 - Aujourd\'hui',
       location: 'Évry, France',
+      logo: '/logo/logo_logistic.png',
       description: 'Développement et maintenance d\'une application web intranet utilisée quotidiennement par l\'entreprise.',
       missions: [
         'Développement Laravel / PHP',
@@ -56,6 +57,7 @@ export function Experience() {
       type: 'Alternance',
       period: 'Septembre 2022 - Août 2025',
       location: 'Évry, France',
+      logo: '/logo/logo_logistic.png',
       description: 'Participation au développement d\'une plateforme métier complète en Laravel/PHP.',
       missions: [
         'Développement fonctionnalités métier',
@@ -70,6 +72,7 @@ export function Experience() {
       type: 'Stage',
       period: 'Mai 2022 - Juillet 2022',
       location: 'Paris, France',
+      logo: '/logo/Logo-IDRIS.jpg',
       description: 'Développement du frontend d\'une application permettant la gestion des ressources de calcul et stockage pour les utilisateurs de l\'IDRIS.',
     },
   ]
@@ -93,11 +96,20 @@ export function Experience() {
               >
                 <CardContent className="p-6">
                   <div className="flex flex-col md:flex-row md:items-start md:justify-between gap-4 mb-4">
-                    <div>
-                      <h3 className="text-2xl font-bold text-foreground mb-2">{exp.role}</h3>
-                      <div className="flex items-center gap-2 text-primary font-semibold mb-2">
-                        <Briefcase size={20} />
-                        <span>{exp.company}</span>
+                    <div className="flex items-start gap-4">
+                      {exp.logo && (
+                        <img 
+                          src={exp.logo} 
+                          alt={exp.company} 
+                          className="w-32 h-32 object-contain rounded-lg flex-shrink-0"
+                        />
+                      )}
+                      <div>
+                        <h3 className="text-2xl font-bold text-foreground mb-2">{exp.role}</h3>
+                        <div className="flex items-center gap-2 text-primary font-semibold mb-2">
+                          <Briefcase size={20} />
+                          <span>{exp.company}</span>
+                        </div>
                       </div>
                     </div>
                     <div className="text-sm text-muted-foreground space-y-2">

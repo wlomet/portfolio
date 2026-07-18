@@ -30,6 +30,7 @@ export function Education() {
       field: 'Ingénierie informatique',
       period: '2022 - 2025',
       location: 'Évry-Courcouronnes, France',
+      logo: '/logo/logo_ensiie.png',
       description: 'Diplôme d\'ingénieur en informatique avec spécialisation en développement logiciel et applications web.',
     },
     {
@@ -38,6 +39,7 @@ export function Education() {
       field: 'Informatique',
       period: '2020 - 2022',
       location: 'Paris, France',
+      logo: '/logo/logo_orsay.png',
       description: 'Diplôme universitaire de technologie en informatique avec focus sur le développement et les bases de données.',
     },
   ]
@@ -61,13 +63,22 @@ export function Education() {
               >
                 <CardContent className="p-6">
                   <div className="flex flex-col md:flex-row md:items-start md:justify-between gap-4 mb-4">
-                    <div>
-                      <h3 className="text-2xl font-bold text-foreground mb-2">{edu.degree}</h3>
-                      <div className="flex items-center gap-2 text-primary font-semibold mb-2">
-                        <BookOpen size={20} />
-                        <span>{edu.school}</span>
+                    <div className="flex items-start gap-4">
+                      {edu.logo && (
+                        <img 
+                          src={edu.logo} 
+                          alt={edu.school} 
+                          className="w-32 h-32 object-contain rounded-lg flex-shrink-0"
+                        />
+                      )}
+                      <div>
+                        <h3 className="text-2xl font-bold text-foreground mb-2">{edu.degree}</h3>
+                        <div className="flex items-center gap-2 text-primary font-semibold mb-2">
+                          <BookOpen size={20} />
+                          <span>{edu.school}</span>
+                        </div>
+                        <p className="text-sm text-muted-foreground">{edu.field}</p>
                       </div>
-                      <p className="text-sm text-muted-foreground">{edu.field}</p>
                     </div>
                     <div className="text-sm text-muted-foreground space-y-2">
                       <div className="flex items-center gap-2">
