@@ -20,12 +20,6 @@ jobs:
           node-version: '18'
           cache: 'npm'
 
-      - name: Install dependencies
-        run: npm install
-
-      - name: Build project
-        run: npm run build
-
       - name: Deploy to production server
         if: github.event_name == 'push' && github.ref == 'refs/heads/main'
         uses: appleboy/ssh-action@master
@@ -36,7 +30,9 @@ jobs:
           script: |
             cd ${{ secrets.SERVER_PATH }}
             git pull -X theirs origin main
-            npm install
-            npm run build
-            # Redémarrer le serveur si nécessaire
-            # sudo systemctl restart votre-service
+
+      - name: Install dependencies
+        run: npm install
+
+      - name: Build project
+        run: npm run build
