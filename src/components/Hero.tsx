@@ -1,7 +1,6 @@
 import { ArrowDown, LinkedinLogo, Envelope } from '@phosphor-icons/react'
 import { Link } from 'react-router-dom'
 import { Button } from '@/components/ui/button'
-import { Avatar, AvatarFallback } from '@/components/ui/avatar'
 
 export function Hero() {
   const handleScroll = (id: string) => {
@@ -58,11 +57,9 @@ export function Hero() {
           </div>
 
           <div className="flex justify-center order-1 md:order-2">
-            <Avatar className="w-64 h-64 md:w-80 md:h-80 border-4 border-primary shadow-2xl">
-              <AvatarFallback className="text-6xl font-bold bg-gradient-to-br from-primary to-accent text-primary-foreground">
-                WL
-              </AvatarFallback>
-            </Avatar>
+            <div className="w-64 h-64 md:w-80 md:h-80 border-4 border-primary shadow-2xl rounded-full overflow-hidden flex items-center justify-center bg-gradient-to-br from-primary to-accent">
+              <img src="/logo/logo_WL.png" alt="Logo" className="w-full h-full object-cover" />
+            </div>
           </div>
         </div>
 

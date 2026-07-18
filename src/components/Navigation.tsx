@@ -44,9 +44,9 @@ export function Navigation() {
           <div className="flex items-center justify-between">
             <Link
               to="/"
-              className="text-xl font-bold text-foreground hover:text-primary transition-colors"
+              className="flex items-center hover:opacity-80 transition-opacity"
             >
-              WL
+              <img src="/logo/logo_WL.png" alt="Logo" className="h-10 w-auto" />
             </Link>
 
             <div className="hidden md:flex items-center gap-8">
