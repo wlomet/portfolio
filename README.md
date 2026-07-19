@@ -141,8 +141,3 @@ Configuré via [vite.config.ts](vite.config.ts) avec React et Tailwind CSS inté
 ## 📝 Licence
 
 Voir le fichier [LICENSE](LICENSE) pour plus de détails.
-
-## 👤 Auteur
-
-Portfolio personnel créé avec Spark Template
-
