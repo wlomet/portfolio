@@ -38,7 +38,7 @@ export function Education() {
       degree: 'DUT Informatique',
       field: 'Informatique',
       period: '2020 - 2022',
-      location: 'Paris, France',
+      location: 'Orsay, France',
       logo: '/logo/logo_orsay.png',
       description: 'Fondamentaux solides en développement avec maîtrise des langages clés (Java, SQL, Python) et des concepts fondamentaux (algorithmes, structures de données, bases de données relationnelles). Projets pratiques couvrant la conception, la programmation orientée objet et les systèmes informatiques.',
     },

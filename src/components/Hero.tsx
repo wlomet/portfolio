@@ -28,7 +28,7 @@ export function Hero() {
               Expérience professionnelle en entreprise et réalisations freelance dans les domaines médical, commerce, automatisation et gestion d'entreprise.
             </p>
             <p className="text-base text-muted-foreground">
-              Développement d'applications web, logiciels sur mesure – Laravel, React, Django – Disponible en freelance 100% remote
+              Développement d'applications web et logiciels sur mesure – Laravel, React, Django – Disponible en freelance 100% remote
             </p>
             <div className="flex flex-wrap gap-4 pt-4">
               <Button asChild size="lg">

@@ -71,7 +71,7 @@ export function Experience() {
       role: 'Développeur Front-End stagiaire',
       type: 'Stage',
       period: 'Mai 2022 - Juillet 2022',
-      location: 'Paris, France',
+      location: 'Orsay, France',
       logo: '/logo/Logo-IDRIS.jpg',
       description: 'Développement du frontend d\'une application permettant la gestion des ressources de calcul et stockage pour les utilisateurs de l\'IDRIS.',
     },
