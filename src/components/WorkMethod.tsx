@@ -66,9 +66,13 @@ export function WorkMethod() {
                 <div className="absolute -top-4 -left-4 bg-primary text-primary-foreground w-10 h-10 rounded-full flex items-center justify-center font-bold text-lg shadow-lg">
                   {index + 1}
                 </div>
-                <CardContent className="p-6 text-center space-y-3 pt-8">
-                  <step.icon size={48} className="mx-auto text-primary" />
-                  <h3 className="font-bold text-lg text-foreground">{step.title}</h3>
+                <CardContent className="p-6 text-center pt-8 flex flex-col items-center">
+                  <div className="h-14 flex items-center justify-center mb-3">
+                    <step.icon size={48} className="text-primary" />
+                  </div>
+                  <div className="min-h-[3.5rem] flex items-center justify-center mb-3">
+                    <h3 className="font-bold text-lg text-foreground">{step.title}</h3>
+                  </div>
                   <p className="text-sm text-muted-foreground">{step.description}</p>
                 </CardContent>
               </Card>

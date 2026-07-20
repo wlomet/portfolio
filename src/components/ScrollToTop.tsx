@@ -10,7 +10,7 @@ export function ScrollToTop() {
     <Button
       onClick={scrollToTop}
       size="icon"
-      className="fixed bottom-8 right-8 rounded-full shadow-lg hover:shadow-xl transition-all z-40"
+      className="fixed bottom-8 right-8 rounded-full shadow-lg hover:shadow-xl transition-all z-40 cursor-pointer"
       aria-label="Retour en haut"
     >
       <CaretUp size={24} />

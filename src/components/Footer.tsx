@@ -1,4 +1,5 @@
 import { GithubLogo, LinkedinLogo, Envelope } from '@phosphor-icons/react'
+import { Link } from 'react-router-dom'
 
 export function Footer() {
   return (
@@ -30,13 +31,13 @@ export function Footer() {
             >
               <GithubLogo size={24} />
             </a>
-            <a
-              href="mailto:william.lomet.pro@gmail.com"
+            <Link
+              to="/contact"
               className="hover:text-primary transition-colors"
-              aria-label="Email"
+              aria-label="Contact"
             >
               <Envelope size={24} />
-            </a>
+            </Link>
           </div>
         </div>
       </div>

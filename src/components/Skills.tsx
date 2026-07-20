@@ -76,7 +76,7 @@ export function Skills() {
                       <Badge
                         key={skillIndex}
                         variant="secondary"
-                        className="px-3 py-1 text-sm hover:bg-primary hover:text-primary-foreground transition-colors"
+                        className="px-3 py-1 text-sm"
                       >
                         {skill}
                       </Badge>

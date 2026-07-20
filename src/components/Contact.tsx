@@ -1,11 +1,18 @@
 import { useState, useEffect, useRef } from 'react'
 import { Card, CardContent } from '@/components/ui/card'
 import { Button } from '@/components/ui/button'
-import { Envelope, MapPin, LinkedinLogo, GithubLogo } from '@phosphor-icons/react'
+import { Envelope, MapPin, LinkedinLogo, GithubLogo, Copy, Check } from '@phosphor-icons/react'
 
 export function Contact() {
   const [isVisible, setIsVisible] = useState(false)
+  const [copied, setCopied] = useState(false)
   const sectionRef = useRef<HTMLDivElement>(null)
+
+  const copyEmail = async () => {
+    await navigator.clipboard.writeText('william.lomet.pro@gmail.com')
+    setCopied(true)
+    setTimeout(() => setCopied(false), 2000)
+  }
 
   useEffect(() => {
     const observer = new IntersectionObserver(
@@ -46,14 +53,24 @@ export function Contact() {
                 <div className="space-y-6">
                   <div className="flex items-center gap-4 p-4 bg-muted/50 rounded-lg">
                     <Envelope size={32} className="text-primary flex-shrink-0" />
-                    <div className="text-left">
+                    <div className="text-left flex-1">
                       <h4 className="font-semibold text-foreground mb-1">Email</h4>
-                      <a
-                        href="mailto:william.lomet.pro@gmail.com"
-                        className="text-muted-foreground hover:text-primary transition-colors text-lg"
-                      >
-                        william.lomet.pro@gmail.com
-                      </a>
+                      <div className="flex items-center gap-2">
+                        <a
+                          href="mailto:william.lomet.pro@gmail.com"
+                          className="text-muted-foreground hover:text-primary transition-colors text-lg"
+                        >
+                          william.lomet.pro@gmail.com
+                        </a>
+                        <button
+                          onClick={copyEmail}
+                          className="text-muted-foreground hover:text-primary transition-colors cursor-pointer p-1 rounded"
+                          aria-label="Copier l'email"
+                          title="Copier l'email"
+                        >
+                          {copied ? <Check size={16} className="text-green-500" /> : <Copy size={16} />}
+                        </button>
+                      </div>
                     </div>
                   </div>
 

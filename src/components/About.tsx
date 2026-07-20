@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { Card, CardContent } from '@/components/ui/card'
-import { Briefcase, Code, Globe, MapPin } from '@phosphor-icons/react'
+import { Briefcase, Code, Globe, MapPin, Laptop } from '@phosphor-icons/react'
 
 export function About() {
   const [isVisible, setIsVisible] = useState(false)
@@ -25,8 +25,8 @@ export function About() {
 
   const stats = [
     { icon: Briefcase, label: '3+ années', sublabel: "d'expérience professionnelle" },
-    { icon: Code, label: 'Applications métier', sublabel: 'en production' },
-    { icon: Code, label: 'Projets freelance', sublabel: 'réalisés' },
+    { icon: Code, label: 'Applications métier', sublabel: 'développées & déployées en entreprise' },
+    { icon: Laptop, label: 'Projets freelance', sublabel: 'livrés à des clients' },
     { icon: Globe, label: 'Stack Full-Stack', sublabel: 'Laravel / React / Django' },
   ]
 
